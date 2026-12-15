@@ -9,7 +9,7 @@ async function main() {
   await prisma.category.deleteMany({});
 
   // Створення категорії Кава
-  const coffeeCategory = await prisma.category.create({
+  await prisma.category.create({
     data: {
       name: 'Кава',
       menuItems: {
@@ -24,7 +24,7 @@ async function main() {
   });
 
   // Створення категорії Десерти
-  const dessertCategory = await prisma.category.create({
+  await prisma.category.create({
     data: {
       name: 'Десерти',
       menuItems: {
